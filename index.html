@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thuso Ya Potlako Acquisitions — Unified Services</title>
+  <meta name="description" content="Explore luxury travel, purified water, and tech innovation from TYP Group." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  
+  <style>
+    :root {
+      --accent: #0ea5a0;
+      --accent-2: #06b6d4;
+      --muted: #6b7280;
+      --white: #ffffff;
+      --radius: 12px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #fbfdff, #f7fbfd);
+      color: #072233;
+    }
+
+    header {
+      padding: 1rem;
+      text-align: center;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 2rem 1rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .tabs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .tab-card {
+      background: white;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .tab-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .tab-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      margin-bottom: 1rem;
+    }
+
+    .tab-card h3 {
+      margin: 0.5rem 0;
+      color: #072233;
+    }
+
+    .tab-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(6,182,170,0.18);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #f8fafb;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh; /* Full viewport height */
+  object-fit: cover;
+  z-index: -2;
+}
+
+.video-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.3); /* Optional: darkens video for readability */
+  z-index: -1;
+}
+  </style>
+</head>
+<body>
+
+    <!-- Background Video -->
+  <video autoplay muted loop id="bg-video">
+    <source src="GenTurbo.MP4" type="video/MP4" />
+    Your browser does not support the video tag.
+  </video>
+
+<header>
+  <h1>Thuso Ya Potlako Acquisitions</h1>
+  <p>Empowering journeys, hydration, and digital innovation</p>
+</header>
+
+<section class="intro">
+  <h2>Explore Our Services</h2>
+  <p>We offer luxury travel experiences, purified drinking water, and tech-driven solutions — all crafted with excellence and emotional intelligence.</p>
+</section>
+
+<video autoplay muted loop playsinline id="bg-video">
+  <source src="GenTurbo.mp4" type="video/MP4" />
+  Your browser does not support the video tag.
+</video>
+<div class="video-overlay"></div>
+
+<section class="tabs-grid">
+
+
+    <!-- Water -->
+     
+  <div class="tab-card">
+    <img src="WaterTabPic.png" alt="Purified Water" />
+    <h3>Purified Water</h3>
+    <p>Clean, crisp bottled water delivered to your door.</p>
+    <a href="https://typwater.netlify.app" class="btn">Find Out More</a>
+  </div>
+
+
+  <!-- Travel -->
+
+  <div class="tab-card">
+    <img src="TravelsTabPic.jpg" alt="Luxury Travel" />
+    <h3>Luxury Travel</h3>
+    <p>Exclusive car hire, curated journeys, and concierge experiences.</p>
+    <a href="https://typtravel.netlify.app" class="btn">Find Out More</a>
+  </div>
+
+
+  <!-- Tech -->
+   
+  <div class="tab-card">
+    <img src="TechTabPic.png" alt="Tech Services" />
+    <h3>Digital Solutions</h3>
+    <p>Web design, cybersecurity, and youth-led innovation.</p>
+    <a href="https://typtech.netlify.app" class="btn">Find Out More</a>
+  </div>
+</section>
+
+<footer>
+  © 2025 Thuso Ya Potlako Group — Empowering Every Step
+</footer>
+
+</body>
+</html>
+
+
+
+
